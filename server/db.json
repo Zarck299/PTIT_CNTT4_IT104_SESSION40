@@ -1,0 +1,30 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "quần jean",
+      "price": 200000,
+      "categoryId": 1,
+      "status": "active",
+      "image": "https://res.cloudinary.com/demo/image/upload/sample.jpg"
+    },
+    {
+      "id": 2,
+      "name": "áo sơ mi",
+      "price": 150000,
+      "categoryId": 2,
+      "status": "inactive",
+      "image": "https://res.cloudinary.com/demo/image/upload/sample.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "quần"
+    },
+    {
+      "id": 2,
+      "name": "áo"
+    }
+  ]
+}
